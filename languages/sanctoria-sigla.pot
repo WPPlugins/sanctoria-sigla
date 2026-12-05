@@ -1,0 +1,1154 @@
+# Copyright (C) 2026 Sanctoria
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Sigla – Local Fonts & Privacy 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sigla\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-14T04:20:47+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: sanctoria-sigla\n"
+
+#. Plugin Name of the plugin
+#: sigla.php
+msgid "Sigla – Local Fonts & Privacy"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: sigla.php
+msgid "https://wordpress.org/plugins/sanctoria-sigla/"
+msgstr ""
+
+#. Description of the plugin
+#: sigla.php
+msgid "Host the Google Fonts your site already uses on your own server, remove the leftover requests to Google, and see every outside service your pages contact. Scans first and changes nothing until you click Host. No ads, no accounts, and no tracking. Settings: Settings > Sanctoria Sigla."
+msgstr ""
+
+#. Author of the plugin
+#: sigla.php
+msgid "Sanctoria"
+msgstr ""
+
+#. Author URI of the plugin
+#: sigla.php
+msgid "https://sanctoria.com/"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-admin-bar.php:39
+#, php-format
+msgid "%s is switched off in wp-config.php"
+msgstr ""
+
+#. translators: %d: number of font URLs.
+#: includes/class-admin-bar.php:42
+#, php-format
+msgid "Fonts: %d request still goes to a font CDN"
+msgid_plural "Fonts: %d requests still go to a font CDN"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: plugin name.
+#: includes/class-admin-bar.php:45
+#, php-format
+msgid "%s test mode: only admins see local fonts"
+msgstr ""
+
+#: includes/class-admin.php:59
+#: includes/class-admin.php:73
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:96
+msgid "Working… this can take a minute."
+msgstr ""
+
+#: includes/class-admin.php:122
+msgid "Loading the catalog…"
+msgstr ""
+
+#: includes/class-admin.php:123
+msgid "The catalog could not be loaded."
+msgstr ""
+
+#. translators: %1$d: shown, %2$d: matching families.
+#: includes/class-admin.php:125
+#, php-format
+msgid "Showing %1$d of %2$d families"
+msgstr ""
+
+#: includes/class-admin.php:126
+msgid "Show more"
+msgstr ""
+
+#: includes/class-admin.php:127
+msgid "Choose styles"
+msgstr ""
+
+#: includes/class-admin.php:128
+msgid "Close"
+msgstr ""
+
+#: includes/class-admin.php:129
+msgid "Add to site"
+msgstr ""
+
+#: includes/class-admin.php:130
+msgid "Update on site"
+msgstr ""
+
+#: includes/class-admin.php:131
+msgid "In your library"
+msgstr ""
+
+#: includes/class-admin.php:132
+#: includes/class-admin.php:736
+#: includes/class-admin.php:786
+msgid "Weights and styles"
+msgstr ""
+
+#: includes/class-admin.php:133
+#: includes/class-admin.php:756
+msgid "Character sets"
+msgstr ""
+
+#: includes/class-admin.php:134
+#: includes/class-library.php:793
+msgid "italic"
+msgstr ""
+
+#. translators: %d: number of styles.
+#: includes/class-admin.php:136
+#, php-format
+msgid "%d styles"
+msgstr ""
+
+#: includes/class-admin.php:137
+msgid "variable"
+msgstr ""
+
+#: includes/class-admin.php:138
+msgid "No families match."
+msgstr ""
+
+#: includes/class-admin.php:139
+#: includes/class-library.php:328
+msgid "Pick at least one weight or style."
+msgstr ""
+
+#: includes/class-admin.php:140
+msgid "Browsers only download a set when a page uses it, but each set adds files on your server."
+msgstr ""
+
+#: includes/class-admin.php:141
+msgid "Downloading to your server…"
+msgstr ""
+
+#: includes/class-admin.php:142
+msgid "Search families"
+msgstr ""
+
+#: includes/class-admin.php:143
+msgid "Category"
+msgstr ""
+
+#: includes/class-admin.php:144
+msgid "All categories"
+msgstr ""
+
+#: includes/class-admin.php:145
+msgid "Sort"
+msgstr ""
+
+#: includes/class-admin.php:146
+msgid "Popular"
+msgstr ""
+
+#: includes/class-admin.php:147
+msgid "A–Z"
+msgstr ""
+
+#: includes/class-admin.php:148
+msgid "Remove this font and its files from your site?"
+msgstr ""
+
+#: includes/class-admin.php:151
+msgid "Sans serif"
+msgstr ""
+
+#: includes/class-admin.php:152
+msgid "Serif"
+msgstr ""
+
+#: includes/class-admin.php:153
+msgid "Display"
+msgstr ""
+
+#: includes/class-admin.php:154
+msgid "Handwriting"
+msgstr ""
+
+#: includes/class-admin.php:155
+msgid "Monospace"
+msgstr ""
+
+#: includes/class-admin.php:170
+msgid "Overview"
+msgstr ""
+
+#: includes/class-admin.php:171
+#: includes/class-privacy.php:83
+msgid "Fonts"
+msgstr ""
+
+#: includes/class-admin.php:172
+msgid "Font library"
+msgstr ""
+
+#: includes/class-admin.php:173
+msgid "Privacy scan"
+msgstr ""
+
+#: includes/class-admin.php:174
+msgid "Tools"
+msgstr ""
+
+#: includes/class-admin.php:191
+msgid "You do not have permission to do this."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-admin.php:236
+#, php-format
+msgid "%s is switched off by SIGLA_DISABLE in wp-config.php. Visitors get the theme's original font requests until that line is removed."
+msgstr ""
+
+#: includes/class-admin.php:285
+msgid "There was nothing to host."
+msgstr ""
+
+#. translators: 1: number of stylesheets, 2: number of loose font files, 3: total size.
+#: includes/class-admin.php:294
+#, php-format
+msgid "Hosted %1$d font stylesheet(s) and %2$d loose font file(s) on your server (%3$s)."
+msgstr ""
+
+#: includes/class-admin.php:296
+msgid "Test mode is on: only administrators see the local fonts. Check a few pages, then click Publish."
+msgstr ""
+
+#. translators: %d: number of failures.
+#: includes/class-admin.php:300
+#, php-format
+msgid "%d download(s) failed. Those fonts keep loading from their original host until the next try; nothing was broken."
+msgstr ""
+
+#. translators: %s: list of caches.
+#: includes/class-admin.php:304
+#, php-format
+msgid "Cleared: %s."
+msgstr ""
+
+#: includes/class-admin.php:315
+msgid "Host the fonts first."
+msgstr ""
+
+#: includes/class-admin.php:319
+msgid "Published. Every visitor now gets the fonts from your own server."
+msgstr ""
+
+#: includes/class-admin.php:329
+msgid "Test mode: only administrators see the local fonts. Visitors get the original requests."
+msgstr ""
+
+#: includes/class-admin.php:341
+msgid "Reverted. The original font requests are back and the local copies were deleted."
+msgstr ""
+
+#: includes/class-admin.php:341
+msgid "Reverted. The original font requests are back. The local copies are kept, so hosting again is instant."
+msgstr ""
+
+#: includes/class-admin.php:342
+msgid "Page caches were asked to clear; if you use a CDN cache, purge it too."
+msgstr ""
+
+#: includes/class-admin.php:367
+msgid "Font settings saved and the local stylesheets rebuilt."
+msgstr ""
+
+#: includes/class-admin.php:384
+msgid "Settings saved."
+msgstr ""
+
+#. translators: %d: number of services.
+#: includes/class-admin.php:395
+#, php-format
+msgid "Privacy scan done: the scanned pages contact %d outside service."
+msgid_plural "Privacy scan done: the scanned pages contact %d outside services."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: pages checked.
+#: includes/class-admin.php:408
+#, php-format
+msgid "Checked %d page(s): no requests to Google, Bunny, or WordPress.com font hosts remain when Sigla is published."
+msgstr ""
+
+#. translators: %d: number of URLs.
+#: includes/class-admin.php:411
+#, php-format
+msgid "%d font request(s) would still reach a font host. Click \"Scan & host fonts\" to host them; the list is below."
+msgstr ""
+
+#: includes/class-admin.php:420
+msgid "Warning cleared."
+msgstr ""
+
+#. translators: 1: family, 2: number of files, 3: size.
+#: includes/class-admin.php:438
+#, php-format
+msgid "Added <strong>%1$s</strong>: %2$d file(s), %3$s, stored on your server. It is now in the block editor, Elementor, and the font list of supported themes."
+msgstr ""
+
+#: includes/class-admin.php:452
+msgid "That font is not in the library."
+msgstr ""
+
+#. translators: %s: family.
+#: includes/class-admin.php:455
+#, php-format
+msgid "Removed <strong>%s</strong> and its files. Text that used it falls back to the next font in its stack."
+msgstr ""
+
+#. translators: 1: pages, 2: stylesheets, 3: files.
+#: includes/class-admin.php:486
+#, php-format
+msgid "Scanned %1$d page(s): found %2$d remote font stylesheet(s) and %3$d loose remote font file(s). Nothing on the site was changed."
+msgstr ""
+
+#: includes/class-admin.php:488
+msgid "Adobe Fonts were found too; their license does not allow self-hosting, so Sigla leaves them alone."
+msgstr ""
+
+#: includes/class-admin.php:535
+msgid "Host the fonts your site already uses on your own server, so visitors never contact Google for them, and see every other outside service your pages load."
+msgstr ""
+
+#: includes/class-admin.php:537
+msgid "Settings sections"
+msgstr ""
+
+#: includes/class-admin.php:571
+msgid "Idle: nothing is rewritten. Scan first, then host."
+msgstr ""
+
+#: includes/class-admin.php:572
+msgid "Test mode: administrators see local fonts; visitors still get the original requests."
+msgstr ""
+
+#: includes/class-admin.php:573
+msgid "Published: every visitor gets fonts from this site."
+msgstr ""
+
+#: includes/class-admin.php:576
+msgid "Status:"
+msgstr ""
+
+#: includes/class-admin.php:578
+msgid "(Overridden: SIGLA_DISABLE is set in wp-config.php, so nothing is rewritten.)"
+msgstr ""
+
+#: includes/class-admin.php:596
+msgid "1. Scan"
+msgstr ""
+
+#. translators: %s: date and time.
+#: includes/class-admin.php:600
+#, php-format
+msgid "Last scan: %s."
+msgstr ""
+
+#. translators: %s: plugin names.
+#: includes/class-admin.php:605
+#, php-format
+msgid "Already local and left alone: fonts served by %s."
+msgstr ""
+
+#: includes/class-admin.php:608
+msgid "Sigla has not scanned this site yet. A scan only reads your pages; it changes nothing."
+msgstr ""
+
+#: includes/class-admin.php:611
+msgid "Scan & host again"
+msgstr ""
+
+#: includes/class-admin.php:611
+msgid "Scan & host fonts"
+msgstr ""
+
+#: includes/class-admin.php:612
+msgid "Scan only"
+msgstr ""
+
+#: includes/class-admin.php:615
+msgid "2. Test, then publish"
+msgstr ""
+
+#: includes/class-admin.php:617
+msgid "\"Scan & host fonts\" downloads the font files into wp-content/uploads/sigla/ and turns on test mode, so only you see the change until you publish."
+msgstr ""
+
+#. translators: %s: family names.
+#: includes/class-admin.php:621
+#, php-format
+msgid "Hosted families: %s."
+msgstr ""
+
+#: includes/class-admin.php:624
+msgid "Publish to all visitors"
+msgstr ""
+
+#: includes/class-admin.php:625
+msgid "View site as admin"
+msgstr ""
+
+#: includes/class-admin.php:627
+msgid "Back to test mode"
+msgstr ""
+
+#: includes/class-admin.php:629
+msgid "Check pages for leftover requests"
+msgstr ""
+
+#: includes/class-admin.php:634
+msgid "Some downloads failed on the last run."
+msgstr ""
+
+#: includes/class-admin.php:634
+msgid "Those fonts keep loading from their original host, so nothing looks broken. Try again later."
+msgstr ""
+
+#: includes/class-admin.php:642
+msgid "Still talking to a font CDN:"
+msgstr ""
+
+#: includes/class-admin.php:642
+msgid "these font requests appeared on your pages after hosting (often after a theme or plugin update). Run \"Scan & host again\" to host them."
+msgstr ""
+
+#: includes/class-admin.php:647
+msgid "Clear this warning"
+msgstr ""
+
+#: includes/class-admin.php:652
+msgid "Last check found these requests:"
+msgstr ""
+
+#: includes/class-admin.php:661
+msgid "Conflicts to fix"
+msgstr ""
+
+#: includes/class-admin.php:669
+msgid "3. Undo"
+msgstr ""
+
+#: includes/class-admin.php:670
+msgid "Revert puts the original font requests back right away and clears page caches."
+msgstr ""
+
+#: includes/class-admin.php:671
+msgid "Also delete the downloaded font files"
+msgstr ""
+
+#: includes/class-admin.php:672
+msgid "Revert to original fonts"
+msgstr ""
+
+#: includes/class-admin.php:687
+msgid "Stylesheet"
+msgstr ""
+
+#: includes/class-admin.php:690
+msgid "Font file"
+msgstr ""
+
+#: includes/class-admin.php:695
+msgid "Request"
+msgstr ""
+
+#: includes/class-admin.php:695
+msgid "Provider"
+msgstr ""
+
+#: includes/class-admin.php:695
+msgid "Found by"
+msgstr ""
+
+#: includes/class-admin.php:695
+msgid "Status"
+msgstr ""
+
+#: includes/class-admin.php:701
+msgid "Local copy ready"
+msgstr ""
+
+#: includes/class-admin.php:701
+msgid "Remote"
+msgstr ""
+
+#. translators: %s: family names.
+#: includes/class-admin.php:716
+#, php-format
+msgid "Font library (local, managed on the Font library tab): %s."
+msgstr ""
+
+#: includes/class-admin.php:719
+msgid "No theme fonts hosted yet. Use \"Scan & host fonts\" on the Overview tab first."
+msgstr ""
+
+#: includes/class-admin.php:734
+msgid "Inventory"
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "Untick a family, weight, or style your site does not need. Nothing is removed unless you untick it. Files stay on disk, so you can tick it again at any time."
+msgstr ""
+
+#: includes/class-admin.php:736
+#: includes/class-admin.php:786
+msgid "Family"
+msgstr ""
+
+#: includes/class-admin.php:736
+#: includes/class-admin.php:786
+msgid "Size on disk"
+msgstr ""
+
+#: includes/class-admin.php:736
+#: includes/class-admin.php:751
+msgid "Preload"
+msgstr ""
+
+#: includes/class-admin.php:745
+msgid "Unload"
+msgstr ""
+
+#: includes/class-admin.php:750
+msgid "Ticked = unloaded."
+msgstr ""
+
+#: includes/class-admin.php:757
+msgid "Browsers only download a character set when a page uses it, so leaving these on is safe. Tick a set to stop serving it entirely."
+msgstr ""
+
+#: includes/class-admin.php:764
+msgid "Loading"
+msgstr ""
+
+#: includes/class-admin.php:769
+msgid "\"swap\" shows text right away in a fallback font and swaps when the font arrives. It is what Lighthouse recommends."
+msgstr ""
+
+#: includes/class-admin.php:770
+msgid "Preload the main text font automatically (the first regular face found)"
+msgstr ""
+
+#: includes/class-admin.php:771
+msgid "Save font settings"
+msgstr ""
+
+#: includes/class-admin.php:780
+msgid "Add new fonts to your site. Sigla downloads them to your own server and serves them from there, so visitors never contact Google. Added fonts show up in the block editor, Elementor, and the font list of supported themes."
+msgstr ""
+
+#: includes/class-admin.php:782
+msgid "Your fonts"
+msgstr ""
+
+#: includes/class-admin.php:784
+msgid "Nothing added yet. Browse Google Fonts below and click \"Add to site\"."
+msgstr ""
+
+#: includes/class-admin.php:786
+msgid "Source"
+msgstr ""
+
+#: includes/class-admin.php:786
+msgid "CSS"
+msgstr ""
+
+#: includes/class-admin.php:786
+msgid "Actions"
+msgstr ""
+
+#: includes/class-admin.php:789
+msgid "Google Fonts (stored here)"
+msgstr ""
+
+#: includes/class-admin.php:789
+msgid "Uploaded"
+msgstr ""
+
+#: includes/class-admin.php:792
+msgid "A file is missing, so this family is not served. Add it again."
+msgstr ""
+
+#: includes/class-admin.php:802
+msgid "Remove"
+msgstr ""
+
+#: includes/class-admin.php:808
+msgid "Browse Google Fonts"
+msgstr ""
+
+#. translators: 1: number of families, 2: date.
+#: includes/class-admin.php:811
+#, php-format
+msgid "%1$d open-source families from the catalog bundled with Sigla (%2$s). Previews are cut on your server and cached there, so even this screen never loads anything from Google in your browser."
+msgstr ""
+
+#: includes/class-admin.php:812
+msgid "The font browser needs JavaScript."
+msgstr ""
+
+#: includes/class-admin.php:814
+msgid "Upload your own fonts"
+msgstr ""
+
+#: includes/class-admin.php:821
+msgid "Uploading font files is not available on this site."
+msgstr ""
+
+#: includes/class-admin.php:823
+msgid "Upload WOFF2, WOFF, TTF, or OTF files, name the family, set each file's weight and style, and use them everywhere the fonts above appear. TrueType and OpenType files are compressed to WOFF on upload. This is part of Sigla Pro."
+msgstr ""
+
+#: includes/class-admin.php:832
+msgid "Lists every outside service your pages contact when a visitor opens them, not only fonts. Sigla fixes the font items; everything else is listed so you can decide what to do. This is a scan result, not legal advice."
+msgstr ""
+
+#: includes/class-admin.php:833
+msgid "Run the privacy scan again"
+msgstr ""
+
+#: includes/class-admin.php:833
+msgid "Run privacy scan"
+msgstr ""
+
+#. translators: 1: number of services, 2: number of pages, 3: date.
+#: includes/class-admin.php:839
+#, php-format
+msgid "Your site talks to %1$d outside service"
+msgid_plural "Your site talks to %1$d outside services"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: pages, 2: date.
+#: includes/class-admin.php:841
+#, php-format
+msgid "Scanned %1$d page(s) as an anonymous visitor on %2$s."
+msgstr ""
+
+#. translators: %s: family names.
+#: includes/class-admin.php:846
+#, php-format
+msgid "Local fonts from your font library (served by this site, not an outside service): %s."
+msgstr ""
+
+#: includes/class-admin.php:848
+msgid "Fonts inside third-party frames (Google Maps, YouTube, reCAPTCHA) load inside that frame and cannot be changed by any plugin."
+msgstr ""
+
+#: includes/class-admin.php:858
+msgid "No outside services were found on the scanned pages."
+msgstr ""
+
+#: includes/class-admin.php:862
+msgid "Service"
+msgstr ""
+
+#: includes/class-admin.php:862
+msgid "Type"
+msgstr ""
+
+#: includes/class-admin.php:862
+msgid "What it means"
+msgstr ""
+
+#: includes/class-admin.php:862
+msgid "Requests"
+msgstr ""
+
+#: includes/class-admin.php:868
+msgid "Sigla can fix this."
+msgstr ""
+
+#: includes/class-admin.php:883
+msgid "Remove preconnect, dns-prefetch, and preload hints to font hosts once fonts are local"
+msgstr ""
+
+#: includes/class-admin.php:884
+msgid "Show test mode and \"still talking to a font CDN\" warnings in the admin bar"
+msgstr ""
+
+#: includes/class-admin.php:885
+msgid "Extra pages to scan"
+msgstr ""
+
+#: includes/class-admin.php:886
+msgid "Sigla scans the home page, the newest post and page, and the posts page. Add other pages from this site that use different fonts (for example a landing page or the shop), one URL per line."
+msgstr ""
+
+#: includes/class-admin.php:888
+msgid "Save"
+msgstr ""
+
+#: includes/class-admin.php:891
+msgid "Emergency off switch"
+msgstr ""
+
+#: includes/class-admin.php:892
+msgid "If fonts ever look wrong and you cannot reach this screen, add this line to wp-config.php. Sigla stops rewriting immediately; remove the line to turn it back on."
+msgstr ""
+
+#: includes/class-admin.php:895
+msgid "Where files live"
+msgstr ""
+
+#: includes/class-admin.php:896
+msgid "Fonts keep their original family names and open licenses (SIL Open Font License or Apache 2.0). Adobe Fonts are never downloaded."
+msgstr ""
+
+#: includes/class-admin.php:911
+msgid "Sigla Pro adds a weekly re-scan that hosts new fonts automatically and emails you, a printable compliance report, detection inside page builders and theme stylesheets, character-set subsetting, unused-weight cleanup, layout-shift-free fallbacks, measured before/after speed, multisite and settings transfer, and white label. One-time purchase: Sigla Pro ($20, one site, three years of updates), Sigla Pro Trinity ($50, three sites, lifetime updates), or Sigla Pro Infinity ($99, unlimited sites, lifetime updates). The free plugin stays fully usable on its own."
+msgstr ""
+
+#: includes/class-admin.php:912
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-admin.php:924
+msgid "Sigla by Sanctoria."
+msgstr ""
+
+#: includes/class-conflicts.php:40
+msgid "OMGF also rewrites Google Fonts. Use one of the two: deactivate OMGF, or deactivate Sigla."
+msgstr ""
+
+#: includes/class-conflicts.php:46
+msgid "Local Google Fonts also hosts Google Fonts. Deactivate it so the two plugins do not rewrite the same stylesheets."
+msgstr ""
+
+#: includes/class-conflicts.php:52
+msgid "This plugin removes Google Fonts before Sigla can host them. Deactivate it, or the theme will fall back to system fonts."
+msgstr ""
+
+#: includes/class-conflicts.php:60
+msgid "In WP Rocket > Settings > Media, turn off \"Self-host Google Fonts\" (and Google Fonts optimization), then clear the cache."
+msgstr ""
+
+#: includes/class-conflicts.php:69
+msgid "In Perfmatters > Fonts, turn off \"Local Google Fonts\" and \"Disable Google Fonts\"."
+msgstr ""
+
+#: includes/class-conflicts.php:78
+msgid "In Autoptimize > Extra > Google Fonts, choose \"Leave as is\"."
+msgstr ""
+
+#: includes/class-conflicts.php:85
+msgid "In LiteSpeed Cache > Page Optimization, turn off \"Load Google Fonts Asynchronously\". It loads fonts with JavaScript that Sigla cannot see."
+msgstr ""
+
+#: includes/class-conflicts.php:91
+msgid "Elementor's \"Load Google Fonts Locally\" is on. That is fine on its own; Sigla treats those fonts as already local. Turn it off if you want Sigla to manage Elementor fonts instead."
+msgstr ""
+
+#: includes/class-conflicts.php:100
+msgid "In Divi > Theme Options > Performance, turn off \"Improve Google Fonts Loading\" so Sigla can see the font stylesheet."
+msgstr ""
+
+#: includes/class-conflicts.php:109
+msgid "Astra's \"Load Google Fonts Locally\" is on (Customizer > Performance). Keep one: turn it off to let Sigla manage fonts."
+msgstr ""
+
+#: includes/class-conflicts.php:116
+msgid "Kadence's \"Load Google Fonts Locally\" is on (Customizer > Performance). Keep one: turn it off to let Sigla manage fonts."
+msgstr ""
+
+#: includes/class-host.php:222
+msgid "Not a supported font stylesheet."
+msgstr ""
+
+#: includes/class-host.php:237
+msgid "The font stylesheet had no @font-face rules."
+msgstr ""
+
+#: includes/class-host.php:264
+msgid "SIL Open Font License 1.1 or Apache 2.0 (see the font family page on the provider)"
+msgstr ""
+
+#: includes/class-host.php:280
+msgid "Font file is not on a known font host."
+msgstr ""
+
+#: includes/class-host.php:308
+msgid "A font file was empty or too large."
+msgstr ""
+
+#: includes/class-host.php:311
+msgid "Could not save a font file in uploads/sigla."
+msgstr ""
+
+#: includes/class-library.php:324
+msgid "That family is not in the Google Fonts catalog that ships with Sigla."
+msgstr ""
+
+#: includes/class-library.php:340
+msgid "An uploaded font with this name is already in your library. Remove it first."
+msgstr ""
+
+#: includes/class-library.php:357
+msgid "Google answered with a font format Sigla does not store. Nothing was added."
+msgstr ""
+
+#: includes/class-library.php:362
+msgid "Google returned no font files for that selection. Nothing was added."
+msgstr ""
+
+#. translators: %d: number of files.
+#: includes/class-library.php:370
+#, php-format
+msgid "That selection needs %d files, which is more than Sigla adds at once. Pick fewer weights or character sets."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-library.php:394
+#, php-format
+msgid "A font file could not be downloaded (%s). Nothing was added, and nothing on the site changed."
+msgstr ""
+
+#: includes/class-library.php:399
+msgid "A downloaded file was not a valid WOFF2 font. Nothing was added."
+msgstr ""
+
+#: includes/class-library.php:404
+msgid "That selection is larger than 50 MB. Pick fewer weights or character sets. Nothing was added."
+msgstr ""
+
+#: includes/class-library.php:409
+msgid "Could not save a font file in uploads/sigla. Nothing was added."
+msgstr ""
+
+#: includes/class-library.php:439
+msgid "SIL Open Font License 1.1 or Apache 2.0 (see the family page on fonts.google.com)"
+msgstr ""
+
+#: includes/class-library.php:456
+msgid "Could not create the uploads/sigla/library folder."
+msgstr ""
+
+#: includes/class-library.php:463
+msgid "Could not create a staging folder in uploads/sigla/library."
+msgstr ""
+
+#: includes/class-library.php:482
+msgid "Nothing to add."
+msgstr ""
+
+#: includes/class-library.php:489
+msgid "A font file was missing before the swap. Nothing was added."
+msgstr ""
+
+#: includes/class-library.php:498
+msgid "Could not replace the existing font folder. Nothing changed."
+msgstr ""
+
+#: includes/class-library.php:506
+msgid "Could not move the new font folder into place. Nothing changed."
+msgstr ""
+
+#. translators: %s: plugin name (white label can rename it).
+#: includes/class-library.php:720
+#, php-format
+msgid "%s (local)"
+msgstr ""
+
+#: includes/class-library.php:858
+msgid "Unknown family."
+msgstr ""
+
+#: includes/class-library.php:881
+msgid "Could not create uploads/sigla/previews."
+msgstr ""
+
+#: includes/class-library.php:911
+msgid "No preview available."
+msgstr ""
+
+#: includes/class-privacy.php:29
+msgid "Google Fonts"
+msgstr ""
+
+#: includes/class-privacy.php:29
+msgid "Font files and stylesheets from Google. Visitors' IP addresses reach Google on every page view. Sigla can host these on your server."
+msgstr ""
+
+#: includes/class-privacy.php:30
+msgid "Bunny Fonts"
+msgstr ""
+
+#: includes/class-privacy.php:30
+msgid "A privacy-friendlier font CDN, but still a third party. Sigla can host these on your server."
+msgstr ""
+
+#: includes/class-privacy.php:31
+msgid "WordPress.com Fonts"
+msgstr ""
+
+#: includes/class-privacy.php:31
+msgid "Fonts served by WordPress.com / Jetpack. Sigla can host these on your server."
+msgstr ""
+
+#: includes/class-privacy.php:32
+msgid "Adobe Fonts (Typekit)"
+msgstr ""
+
+#: includes/class-privacy.php:32
+msgid "Adobe's license does not allow copying these files to your server, so Sigla only reports them. Consider replacing them with an open-license font."
+msgstr ""
+
+#: includes/class-privacy.php:33
+msgid "Font Awesome CDN"
+msgstr ""
+
+#: includes/class-privacy.php:33
+msgid "Icon font loaded from Font Awesome's CDN. Many themes can load a local copy instead."
+msgstr ""
+
+#: includes/class-privacy.php:34
+msgid "Gravatar"
+msgstr ""
+
+#: includes/class-privacy.php:34
+msgid "Profile pictures next to comments come from Gravatar (Automattic). Settings > Discussion can turn avatars off."
+msgstr ""
+
+#: includes/class-privacy.php:35
+msgid "WordPress emoji images"
+msgstr ""
+
+#: includes/class-privacy.php:35
+msgid "WordPress's emoji script can load emoji images from s.w.org when a browser lacks emoji support."
+msgstr ""
+
+#: includes/class-privacy.php:36
+msgid "YouTube"
+msgstr ""
+
+#: includes/class-privacy.php:36
+msgid "Embedded videos load YouTube (Google) as soon as the page opens. A click-to-load preview avoids this."
+msgstr ""
+
+#: includes/class-privacy.php:37
+msgid "Vimeo"
+msgstr ""
+
+#: includes/class-privacy.php:37
+msgid "Embedded Vimeo videos contact Vimeo when the page opens."
+msgstr ""
+
+#: includes/class-privacy.php:38
+msgid "Google Maps"
+msgstr ""
+
+#: includes/class-privacy.php:38
+msgid "Map embeds load Google Maps when the page opens. Fonts inside the map frame cannot be changed by any plugin."
+msgstr ""
+
+#: includes/class-privacy.php:39
+msgid "Google reCAPTCHA"
+msgstr ""
+
+#: includes/class-privacy.php:39
+msgid "Spam protection from Google, often added by form plugins."
+msgstr ""
+
+#: includes/class-privacy.php:40
+msgid "Google Analytics / Tag Manager / Ads"
+msgstr ""
+
+#: includes/class-privacy.php:40
+msgid "Analytics or advertising tags from Google."
+msgstr ""
+
+#: includes/class-privacy.php:41
+msgid "Meta (Facebook / Instagram)"
+msgstr ""
+
+#: includes/class-privacy.php:41
+msgid "Facebook pixel, like buttons, or Instagram embeds."
+msgstr ""
+
+#: includes/class-privacy.php:42
+msgid "X (Twitter)"
+msgstr ""
+
+#: includes/class-privacy.php:42
+msgid "Embedded posts or share buttons from X."
+msgstr ""
+
+#: includes/class-privacy.php:43
+msgid "Microsoft Clarity / Bing"
+msgstr ""
+
+#: includes/class-privacy.php:43
+msgid "Session recording or ad tracking from Microsoft."
+msgstr ""
+
+#: includes/class-privacy.php:44
+msgid "Hotjar"
+msgstr ""
+
+#: includes/class-privacy.php:44
+msgid "Session recording and heatmaps."
+msgstr ""
+
+#: includes/class-privacy.php:45
+msgid "LinkedIn"
+msgstr ""
+
+#: includes/class-privacy.php:45
+msgid "LinkedIn Insight tag or embeds."
+msgstr ""
+
+#: includes/class-privacy.php:46
+msgid "TikTok"
+msgstr ""
+
+#: includes/class-privacy.php:46
+msgid "TikTok pixel or embeds."
+msgstr ""
+
+#: includes/class-privacy.php:47
+msgid "Pinterest"
+msgstr ""
+
+#: includes/class-privacy.php:47
+msgid "Pinterest tag or buttons."
+msgstr ""
+
+#: includes/class-privacy.php:48
+msgid "Cloudflare Web Analytics"
+msgstr ""
+
+#: includes/class-privacy.php:48
+msgid "Cloudflare's analytics beacon."
+msgstr ""
+
+#: includes/class-privacy.php:49
+msgid "Jetpack / WordPress.com"
+msgstr ""
+
+#: includes/class-privacy.php:49
+msgid "Jetpack stats, image CDN, or widgets served by WordPress.com."
+msgstr ""
+
+#: includes/class-privacy.php:50
+msgid "Public code CDNs"
+msgstr ""
+
+#: includes/class-privacy.php:50
+msgid "Scripts or stylesheets loaded from a public CDN. A local copy usually works the same."
+msgstr ""
+
+#: includes/class-privacy.php:51
+msgid "Stripe"
+msgstr ""
+
+#: includes/class-privacy.php:51
+msgid "Payment scripts. Usually required on checkout pages."
+msgstr ""
+
+#: includes/class-privacy.php:52
+msgid "PayPal"
+msgstr ""
+
+#: includes/class-privacy.php:52
+msgid "Payment buttons or scripts."
+msgstr ""
+
+#: includes/class-privacy.php:53
+msgid "Chat / CRM widgets"
+msgstr ""
+
+#: includes/class-privacy.php:53
+msgid "Live chat, CRM, or form widgets from an outside provider."
+msgstr ""
+
+#: includes/class-privacy.php:54
+msgid "Mailchimp"
+msgstr ""
+
+#: includes/class-privacy.php:54
+msgid "Mailchimp popup or signup scripts."
+msgstr ""
+
+#: includes/class-privacy.php:55
+msgid "Spotify / SoundCloud"
+msgstr ""
+
+#: includes/class-privacy.php:55
+msgid "Embedded audio players."
+msgstr ""
+
+#: includes/class-privacy.php:84
+msgid "Code and icon CDNs"
+msgstr ""
+
+#: includes/class-privacy.php:85
+msgid "Images and avatars"
+msgstr ""
+
+#: includes/class-privacy.php:86
+msgid "Embeds"
+msgstr ""
+
+#: includes/class-privacy.php:87
+msgid "Analytics, ads, and widgets"
+msgstr ""
+
+#: includes/class-privacy.php:88
+msgid "Payments"
+msgstr ""
+
+#: includes/class-privacy.php:89
+msgid "Other outside hosts"
+msgstr ""
+
+#: includes/class-privacy.php:241
+msgid "An outside host this site contacts. Check which plugin or theme adds it."
+msgstr ""
+
+#: includes/class-scanner.php:200
+msgid "your font library"
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: URL.
+#: includes/class-util.php:251
+#, php-format
+msgid "HTTP %1$d from %2$s"
+msgstr ""
+
+#: includes/class-util.php:274
+msgid "Could not create the uploads/sigla folder."
+msgstr ""
+
+#: includes/class-util.php:491
+msgid "Sigla"
+msgstr ""

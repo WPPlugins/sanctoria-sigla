@@ -1,0 +1,58 @@
+.sigla-wrap{max-width:1100px}
+.sigla-lead{max-width:48rem;color:#3c434a}
+.sigla-status{max-width:60rem;margin:8px 0 14px;padding:8px 12px;border-left:4px solid #8c8f94;background:#fff}
+.sigla-status-test{border-left-color:#9C7A2E}
+.sigla-status-live{border-left-color:#1e7d32}
+.sigla-tabs{display:flex;flex-wrap:wrap;gap:4px;margin:0;border-bottom:1px solid #dcdcde}
+.sigla-tab{display:inline-block;padding:8px 14px;text-decoration:none;color:#2c3338;border-radius:4px 4px 0 0}
+.sigla-tab:focus{box-shadow:0 0 0 2px #2271b1;outline:0}
+.sigla-tab.is-active{background:#fff;border:1px solid #dcdcde;border-bottom-color:#fff;margin-bottom:-1px;font-weight:600}
+.sigla-panel{display:none;background:#fff;border:1px solid #dcdcde;border-top:0;padding:8px 20px 16px}
+.sigla-panel.is-active{display:block}
+.sigla-panel h2{font-size:15px;margin:22px 0 8px}
+.sigla-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.sigla-inline-form{display:inline-flex;gap:8px;align-items:center;margin:0}
+.sigla-check-inline{margin-right:6px}
+.sigla-table{margin:10px 0}
+.sigla-table td,.sigla-table th{vertical-align:top}
+.sigla-url{word-break:break-all;font-size:12px}
+.sigla-chip{display:inline-block;margin:0 10px 4px 0;white-space:nowrap}
+.sigla-ok{color:#1e7d32;font-weight:600}
+.sigla-info{margin:16px 0 12px;padding:10px 14px;background:#f6f7f7;border-left:4px solid #C9A24A}
+.sigla-info p{margin:.4em 0}
+.sigla-warn{border-left-color:#d63638}
+.sigla-big{font-size:18px;font-weight:600;margin:16px 0 4px}
+.sigla-row{display:grid;grid-template-columns:210px minmax(0,1fr);gap:12px;margin:0 0 10px;align-items:center}
+@media (max-width:782px){.sigla-row{grid-template-columns:1fr}}
+.sigla-row label{font-weight:600}
+.sigla-row select,.sigla-row input[type=text],.sigla-row input[type=url],.sigla-row input[type=email]{max-width:100%}
+.sigla-code{background:#f6f7f7;padding:8px 12px;display:inline-block}
+.sigla-danger{color:#b32d2e!important;border-color:#b32d2e!important}
+.sigla-upsell{margin-top:24px;padding:12px 16px;background:#f6f7f7;border-left:4px solid #1B2A4A;display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.sigla-upsell p{margin:0}
+.sigla-footer{margin-top:18px}
+.sigla-busy{opacity:.6;pointer-events:none}
+.sigla-stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:12px 0}
+.sigla-stat{background:#f6f7f7;padding:12px;border-radius:4px}
+.sigla-stat strong{display:block;font-size:20px}
+.sigla-browser-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.sigla-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:10px 0}
+.sigla-card{border:1px solid #dcdcde;border-radius:4px;padding:12px;display:flex;flex-direction:column;gap:6px;min-height:150px}
+.sigla-card-head{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.sigla-card-name{font-size:18px;font-weight:400;line-height:1.3}
+.sigla-sample{font-size:20px;line-height:1.3;margin:4px 0;flex:1;color:#1d2327;overflow-wrap:anywhere}
+.sigla-card .button{align-self:flex-start}
+.sigla-badge{font-size:11px;background:#edfaef;color:#1e7d32;border-radius:3px;padding:1px 6px;white-space:nowrap}
+.sigla-detail{grid-column:1/-1;border:1px solid #C9A24A;border-radius:4px;padding:6px 16px 10px;background:#fcfaf5}
+.sigla-detail h3{margin:10px 0 4px;font-size:16px}
+.sigla-detail-label{font-weight:600;margin:12px 0 4px}
+.sigla-variants{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px 16px}
+.sigla-variant span{font-size:17px;line-height:1.5}
+.sigla-detail-msg{color:#b32d2e;margin-left:8px}
+.sigla-lib-name{font-size:18px}
+.sigla-warn-text{color:#b32d2e}
+.sigla-locked{padding:10px 14px;background:#f6f7f7;border-left:4px solid #8c8f94;max-width:60rem}
+.sigla-locked p{margin:.3em 0}
+.sigla-locked .dashicons{color:#8c8f94;vertical-align:text-bottom}
+.sigla-upload-rows{margin:8px 0}
+.sigla-upload-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 6px}
